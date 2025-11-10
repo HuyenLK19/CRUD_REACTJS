@@ -1,0 +1,84 @@
+{
+  "staffs": [
+    {
+      "id": "1",
+      "name": "Minh Tuấn",
+      "dateOfBirth": "1990-05-15",
+      "gender": "Male",
+      "email": "minhtuan@example.com",
+      "address": "Hà Nội, Việt Nam"
+    },
+    {
+      "id": "3",
+      "name": "Khánh Huyền",
+      "dateOfBirth": "2004-09-19",
+      "gender": "Female",
+      "email": "khanhuyen@example.com",
+      "address": "Nam Từ Liêm, Hà Nội"
+    },
+    {
+      "id": "4",
+      "name": "Hoàng Sơn",
+      "dateOfBirth": "1995-03-10",
+      "gender": "Male",
+      "email": "hoangson@example.com",
+      "address": "Đà Nẵng, Việt Nam"
+    },
+    {
+      "id": "6",
+      "name": "Văn Dũng",
+      "dateOfBirth": "1987-11-12",
+      "gender": "Male",
+      "email": "vandung@example.com",
+      "address": "Cần Thơ, Việt Nam"
+    },
+    {
+      "id": "7",
+      "name": "Minh Châu",
+      "dateOfBirth": "1993-08-08",
+      "gender": "Female",
+      "email": "minhchau@example.com",
+      "address": "Hà Nội, Việt Nam"
+    },
+    {
+      "id": "8",
+      "name": "Ngọc Ánh",
+      "dateOfBirth": "1991-01-30",
+      "gender": "Female",
+      "email": "ngocanh@example.com",
+      "address": "Hồ Chí Minh, Việt Nam"
+    },
+    {
+      "id": "9",
+      "name": "Trung Kiên",
+      "dateOfBirth": "1994-06-17",
+      "gender": "Male",
+      "email": "trungkien@example.com",
+      "address": "Đà Nẵng, Việt Nam"
+    },
+    {
+      "id": "11",
+      "name": "Đức Anh",
+      "dateOfBirth": "1996-04-04",
+      "gender": "Male",
+      "email": "ducanh@example.com",
+      "address": "Nam Định, Việt Nam"
+    },
+    {
+      "name": "Hồng Nhung",
+      "dateOfBirth": "1985-02-20",
+      "gender": "Male",
+      "email": "hongnhung@example.com",
+      "address": "Hà Nammm, Việt Nam",
+      "id": "12"
+    },
+    {
+      "id": "d4ca",
+      "name": "Lê Khánh Huyền",
+      "dateOfBirth": "2004-09-19",
+      "gender": "Female",
+      "email": "lkhuyen.mmiv@gmail.com",
+      "address": "Phú Thọ"
+    }
+  ]
+}
